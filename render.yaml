@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: project-health-reporting-agent
+    runtime: python
+    plan: free
+    rootDir: ProjectHealthReportingAgent
+    buildCommand: pip install -r requirements.txt
+    startCommand: streamlit run app.py --server.address 0.0.0.0 --server.port $PORT --server.headless true
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.5
+      - key: OPENAI_MODEL
+        value: gpt-4o-mini
+      - key: OPENAI_API_KEY
+        sync: false
