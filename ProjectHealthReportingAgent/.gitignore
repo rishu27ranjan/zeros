@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.pyo
+.DS_Store
+.venv/
+venv/
+.env
+outputs/weekly/*
+outputs/monthly/*
+outputs/presentations/*
+!outputs/weekly/.gitkeep
+!outputs/monthly/.gitkeep
+!outputs/presentations/.gitkeep

@@ -1,0 +1,4 @@
+Project Name,Task,Owner,Status,Start Date,Finish Date,Completion %,Comments,Schedule Variance %,Planned Budget,Actual Budget,Blocker,Risk,Is Milestone,Critical
+Nebula ERP,Build Sprint 4,Rahul Sen,Behind,2026-06-01,2026-07-05,40,Stakeholders are dissatisfied and requesting escalation,22,200000,236000,Critical blocker: environment outage,Critical delivery risk,No,No
+Nebula ERP,Security Approval Milestone,Rahul Sen,Missed,2026-07-01,2026-07-01,0,Security team raised concern,20,0,0,Critical blocker: approval pending,Compliance risk,Yes,Yes
+Nebula ERP,Deployment Planning,Rahul Sen,Blocked,2026-07-06,2026-07-20,10,Team is unhappy due to dependency delays,18,50000,62000,Critical blocker: vendor dependency,Dependency risk,No,No

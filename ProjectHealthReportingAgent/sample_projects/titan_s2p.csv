@@ -1,0 +1,4 @@
+Project Name,Task,Owner,Status,Start Date,Finish Date,Completion %,Comments,Schedule Variance %,Planned Budget,Actual Budget,Blocker,Risk,Is Milestone,Critical
+Titan S2P,Phase 1 Foundation,Asha Rao,On Track,2026-06-01,2026-06-28,95,Stakeholders are satisfied and confident,2,100000,98000,,Low dependency risk,No,No
+Titan S2P,Phase 2 Integration,Asha Rao,Behind,2026-06-29,2026-07-31,45,Some concern about integration delay,12,150000,156000,Vendor API response pending,Dependency risk,No,No
+Titan S2P,Integration Readiness Milestone,Asha Rao,Delayed,2026-07-15,2026-07-15,50,Neutral feedback from steering group,12,0,0,,Delayed delivery,Yes,No
